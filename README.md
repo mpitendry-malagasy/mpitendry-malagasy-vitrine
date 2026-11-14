@@ -1,46 +1,34 @@
-# Astro Starter Kit: Basics
+# Mpitendry Malagasy
+
+Site vitrine bilingue (français et malgache) pour le projet Mpitendry Malagasy, développé par Group Jejy. Le site est une page Astro statique, sans route supplémentaire.
+
+## Prérequis
+
+- Node.js 22.23.4 ou version ultérieure
+- npm
+
+## Développement
 
 ```sh
-npm create astro@latest -- --template basics
+npm install
+npm run dev -- --host 0.0.0.0
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+L’adresse réseau affichée par Astro permet de vérifier le site depuis un téléphone connecté au même réseau local.
 
-## 🚀 Project Structure
+## Version de production
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```sh
+npm run build
+npm run preview -- --host 0.0.0.0
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+Astro génère le site statique dans `dist/`. Pour le publier, déployer le contenu de ce dossier sur un hébergeur de sites statiques avec HTTPS. Le domaine et l’hébergeur ne sont pas encore configurés dans le projet.
 
-## 🧞 Commands
+## Formulaire de contact
 
-All commands are run from the root of the project, from a terminal:
+Le formulaire prépare un e-mail vers `razakamahefaharoavo9@gmail.com` dans l’application de messagerie du visiteur. Il ne stocke pas et ne transmet pas de formulaire à un serveur.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## Avant la mise en ligne publique
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Compléter les informations signalées dans le panneau « Mentions légales » : raison sociale et forme juridique, adresse du siège, numéros STAT/NIF/RCS ou confirmation qu’ils ne s’appliquent pas, responsable de publication, hébergeur (nom, adresse et contact) et responsable de la protection des données. Définir également la durée de conservation des e-mails reçus.
