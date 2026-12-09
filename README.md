@@ -1,6 +1,6 @@
-# Mpitendry Malagasy
+# Mpitendry Malagasy Ofisialy
 
-Site vitrine bilingue (français et malgache) pour le projet Mpitendry Malagasy, développé par Group Jejy. Le site est une page Astro statique, sans route supplémentaire.
+Site vitrine bilingue (français et malgache) pour le projet Mpitendry Malagasy Ofisialy, développé par Group Jejy. Le site est une page Astro statique, sans route supplémentaire.
 
 ## Prérequis
 
