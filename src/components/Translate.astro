@@ -1,0 +1,11 @@
+---
+import { translateHtml, type Lang } from '../i18n';
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+const html = await Astro.slots.render('default');
+---
+<Fragment set:html={translateHtml(html, lang)} />
