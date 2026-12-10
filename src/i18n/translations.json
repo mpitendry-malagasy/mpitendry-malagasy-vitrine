@@ -98,7 +98,9 @@
 		"messagePlaceholder": "Dites-nous comment nous pouvons vous aider.",
 		"switchToFr": "Version française",
 		"switchToMg": "Version malgache",
-		"emailPlaceholder": "vous@exemple.com"
+		"emailPlaceholder": "vous@exemple.com",
+		"heroSecondary": "Nous écrire",
+		"emailLabel": "E-mail"
 	},
 	"mg": {
 		"navProject": "Ny tetikasa",
@@ -199,6 +201,8 @@
 		"messagePlaceholder": "Lazao anay izay tianao hambara.",
 		"switchToFr": "Dikan-teny frantsay",
 		"switchToMg": "Dikan-teny malagasy",
-		"emailPlaceholder": "anaranao@ohatra.com"
+		"emailPlaceholder": "anaranao@ohatra.com",
+		"heroSecondary": "Manorata aminay",
+		"emailLabel": "Mailaka"
 	}
 }
